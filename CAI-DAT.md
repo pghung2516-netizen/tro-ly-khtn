@@ -53,7 +53,7 @@ Cô gõ `cập nhật trợ lý`. Codex cần mạng để tải bản mới nê
 ## Hỏng thì xem
 | Dấu hiệu | Làm gì |
 |---|---|
-| `node` không nhận ra | Đóng hết cửa sổ Codex, PowerShell rồi mở lại |
+| `node` không nhận ra | Đóng hết cửa sổ Codex, PowerShell rồi mở lại. Chưa cài thì trợ lý sẽ xin phép cài giúp |
 | Codex đọc file ra chữ lạ kiểu `GiÃ¡o Ã¡n` | Chưa có PowerShell 7. Cài theo mục 1 rồi mở lại Codex |
 | Codex không biết soạn theo mẫu | Đang mở nhầm thư mục. Phải mở đúng thư mục có file `AGENTS.md` |
 | Báo "KHÔNG GHI ĐƯỢC" khi xuất file | File đó đang mở trong Word, PowerPoint. Đóng lại rồi bảo làm tiếp |

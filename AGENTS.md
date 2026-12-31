@@ -40,7 +40,13 @@ Không bịa số trang, số bài, số liệu thí nghiệm, tên văn bản. 
 - Không gửi bài của cô, sách, tên hay điểm học sinh ra ngoài. Không `git add` gì trong `BAI-CUA-CO/`, không `git push`.
 
 ## Chạy công cụ
-Công cụ trong `cong-cu/` chỉ cần Node. Dùng Node có sẵn trong bộ thư viện đi kèm Codex (workspace dependencies), không có thì dùng `node` của máy. Cả hai đều không có thì vẫn làm bài, tự soát bằng tay theo `kiem-dung-sai` và nói thật là máy kiểm chưa chạy được. Đường dẫn có dấu và khoảng trắng nên luôn để trong ngoặc kép.
+Công cụ trong `cong-cu/` chỉ cần Node. Dùng Node có sẵn trong bộ thư viện đi kèm Codex (workspace dependencies), không có thì dùng `node` của máy. Đường dẫn có dấu và khoảng trắng nên luôn để trong ngoặc kép.
+
+Cả hai đều không có thì đề nghị cài, đừng bắt cô tự tìm:
+1. Nói một câu dễ hiểu: "Máy cô thiếu một phần mềm miễn phí tên Node.js để em xuất file. Em cài giúp cô nhé? Có khung hỏi thì cô bấm đồng ý."
+2. Cô đồng ý thì xin quyền (cần mạng, ghi ngoài thư mục) rồi chạy `winget install --id OpenJS.NodeJS.LTS -e --source winget --accept-package-agreements --accept-source-agreements`. Chỉ cài đúng gói này.
+3. Cài xong mà `node` chưa nhận thì gọi thẳng `& "$env:ProgramFiles\nodejs\node.exe"`. Vẫn không được thì nhờ cô đóng hẳn ứng dụng, mở lại cuộc này rồi nhắn "Làm tiếp."
+4. Cô không muốn, hoặc cài báo lỗi: không thử cách khác. Vẫn soạn nội dung, tự soát theo `kiem-dung-sai`, nói thật là chưa xuất được file và máy kiểm chưa chạy, bảo cô nhắn người cài đặt.
 
 Máy cô là Windows. Mọi file chữ ở đây là UTF-8: đọc bằng `Get-Content -Raw -Encoding utf8 "<file>"`, thấy chữ vỡ kiểu `GiÃ¡o Ã¡n` thì đang đọc sai cách, đọc lại rồi mới làm. Tạo hoặc sửa file chữ bằng công cụ sửa file của Codex (apply_patch), không dùng `>` hay `Out-File`.
 
