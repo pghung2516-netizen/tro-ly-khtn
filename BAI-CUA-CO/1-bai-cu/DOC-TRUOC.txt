@@ -1,0 +1,3 @@
+Chép (không cắt) 5 đến 10 giáo án, slide cũ của cô vào đây.
+Sau đó nói với trợ lý: "Học phong cách của cô từ bài cũ".
+Nên xoá tên và điểm học sinh trước khi chép vào.

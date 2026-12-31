@@ -1,0 +1,189 @@
+{
+ "tieuDe": "Liên kết hoá học hình thành thế nào?",
+ "chat": [
+  {
+   "loai": "ion",
+   "ct": "NaCl",
+   "ten": "Sodium chloride",
+   "cho": "Na",
+   "nhan": "Cl",
+   "n": 1
+  },
+  {
+   "loai": "ion",
+   "ct": "MgO",
+   "ten": "Magnesium oxide",
+   "cho": "Mg",
+   "nhan": "O",
+   "n": 2
+  },
+  {
+   "loai": "cht",
+   "ct": "H2",
+   "ten": "Hydrogen",
+   "lech": [
+    455
+   ],
+   "tam": {
+    "e": "H",
+    "rieng": []
+   },
+   "ngoai": [
+    {
+     "e": "H",
+     "goc": 0,
+     "bac": 1,
+     "rieng": []
+    }
+   ]
+  },
+  {
+   "loai": "cht",
+   "ct": "Cl2",
+   "ten": "Chlorine",
+   "lech": [
+    380
+   ],
+   "tam": {
+    "e": "Cl",
+    "rieng": [
+     90,
+     180,
+     270
+    ]
+   },
+   "ngoai": [
+    {
+     "e": "Cl",
+     "goc": 0,
+     "bac": 1,
+     "rieng": [
+      90,
+      0,
+      -90
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "cht",
+   "ct": "N2",
+   "ten": "Nitrogen",
+   "lech": [
+    420
+   ],
+   "tam": {
+    "e": "N",
+    "rieng": [
+     180
+    ]
+   },
+   "ngoai": [
+    {
+     "e": "N",
+     "goc": 0,
+     "bac": 3,
+     "rieng": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "cht",
+   "ct": "H2O",
+   "ten": "Nước",
+   "lech": [
+    500,
+    270
+   ],
+   "tam": {
+    "e": "O",
+    "rieng": [
+     -50,
+     -130
+    ]
+   },
+   "ngoai": [
+    {
+     "e": "H",
+     "goc": 37.75,
+     "bac": 1,
+     "rieng": []
+    },
+    {
+     "e": "H",
+     "goc": 142.25,
+     "bac": 1,
+     "rieng": []
+    }
+   ]
+  },
+  {
+   "loai": "cht",
+   "ct": "NH3",
+   "ten": "Ammonia",
+   "lech": [
+    500,
+    290
+   ],
+   "tam": {
+    "e": "N",
+    "rieng": [
+     270
+    ],
+    "xoay": 55
+   },
+   "ngoai": [
+    {
+     "e": "H",
+     "goc": 90,
+     "bac": 1,
+     "rieng": []
+    },
+    {
+     "e": "H",
+     "goc": 200,
+     "bac": 1,
+     "rieng": []
+    },
+    {
+     "e": "H",
+     "goc": 340,
+     "bac": 1,
+     "rieng": []
+    }
+   ]
+  },
+  {
+   "loai": "cht",
+   "ct": "CO2",
+   "ten": "Carbon dioxide",
+   "tam": {
+    "e": "C",
+    "rieng": []
+   },
+   "ngoai": [
+    {
+     "e": "O",
+     "goc": 0,
+     "bac": 2,
+     "rieng": [
+      60,
+      -60
+     ]
+    },
+    {
+     "e": "O",
+     "goc": 180,
+     "bac": 2,
+     "rieng": [
+      60,
+      -60
+     ]
+    }
+   ]
+  }
+ ],
+ "ghiChu": "Mô hình để hiểu cách electron sắp xếp, không vẽ đúng tỉ lệ. Hai màu electron chỉ giúp theo dõi, mọi electron đều giống nhau."
+}

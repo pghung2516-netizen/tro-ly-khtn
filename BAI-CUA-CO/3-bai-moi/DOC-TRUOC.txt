@@ -1,0 +1,2 @@
+Bài trợ lý soạn xong nằm ở đây, mỗi bài một thư mục.
+Muốn mang đi máy khác thì chép cả thư mục của bài.

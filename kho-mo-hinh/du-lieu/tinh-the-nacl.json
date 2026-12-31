@@ -1,0 +1,17 @@
+{
+ "tieuDe": "Tinh thể muối ăn",
+ "ten": "NaCl<small>Sodium chloride (muối ăn)</small>",
+ "khoangCach": 2.82,
+ "duong": {
+  "e": "Na",
+  "nhan": "Na<sup>+</sup>",
+  "r": 1.02
+ },
+ "am": {
+  "e": "Cl",
+  "nhan": "Cl<sup>−</sup>",
+  "r": 1.81
+ },
+ "ket": "Ion Na<sup>+</sup> và Cl<sup>−</sup> xếp xen kẽ, nối tiếp nhau theo mọi hướng. Muối ăn không có từng phân tử NaCl riêng lẻ.",
+ "ghiChu": "Hạt muối thật chứa vô số ion, ở đây chỉ vẽ một góc rất nhỏ nên số ion hai loại có thể lệch nhau. Trong cả hạt muối, tỉ lệ là 1 : 1."
+}

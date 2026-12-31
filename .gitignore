@@ -1,0 +1,10 @@
+# Bài của cô không bao giờ lên mạng
+/BAI-CUA-CO/**
+!/BAI-CUA-CO/
+!/BAI-CUA-CO/*/
+!/BAI-CUA-CO/**/DOC-TRUOC.txt
+.DS_Store
+Thumbs.db
+~$*
+node_modules/
+.env*

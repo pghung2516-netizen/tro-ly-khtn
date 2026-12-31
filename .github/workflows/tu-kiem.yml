@@ -1,0 +1,38 @@
+name: Tự kiểm trên Windows
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: Trợ lý của cô
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Bộ công cụ
+        working-directory: Trợ lý của cô
+        run: node cong-cu/thu.mjs
+      - name: Lối tắt ngoài màn hình nền
+        working-directory: Trợ lý của cô
+        shell: pwsh
+        run: |
+          node cong-cu/loi-tat.mjs
+          if ($LASTEXITCODE) { exit 1 }
+          $ban = [Environment]::GetFolderPath('Desktop')
+          $s = (New-Object -ComObject Shell.Application).NameSpace($ban)
+          foreach ($t in 'Bài mới của cô','Bài cũ của cô','Hướng dẫn trợ lý') {
+            $k = $s.ParseName("$t.lnk")
+            if (-not $k) { throw "Thiếu lối tắt $t" }
+            $d = $k.GetLink.Path
+            "$t -> $d"
+            if (-not (Test-Path -LiteralPath $d)) { throw "Lối tắt $t trỏ sai" }
+          }
+          $u = Get-Content -LiteralPath "$ban\Soạn bài mới.url" | Select-String 'URL='
+          $p = [Uri]::UnescapeDataString(($u -replace '^.*path=',''))
+          "Soạn bài mới -> $p"
+          if (-not (Test-Path -LiteralPath "$p\AGENTS.md")) { throw 'Soạn bài mới trỏ sai' }
